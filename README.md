@@ -55,8 +55,8 @@ _10 of 100 columns are shown_
 - **Image Size (Mb):** `125.16`
 
 **Computational Performance (seconds):**
-- 10 inputs: `32.41`
-- 100 inputs: `463.92`
+- 10 inputs: `29.68`
+- 100 inputs: `351.01`
 - 10000 inputs: `-1`
 
 ### References
