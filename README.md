@@ -3,7 +3,7 @@
 Searches GDBChEMBL for the 100 closest analogues of a query molecule using ECFP4 Tanimoto similarity. GDBChEMBL is a ten-million-molecule slice of GDB17, the enumeration of 166 billion small organic structures, drawn by Buhlmann and Reymond with a ChEMBL-likeness score so the retained molecules resemble what chemists actually make. Neighbours are hypothetical but synthetically plausible, useful for idea generation rather than sourcing. The library is not bundled, so every query travels to an external Reymond group server.
 
 This model was incorporated on 2022-08-15.
-Last packaged on 2026-09-01.
+Last packaged on 2026-12-14.
 
 ## Information
 ### Identifiers
@@ -52,11 +52,11 @@ _10 of 100 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `1`
 - **Environment Size (Mb):** `316`
-- **Image Size (Mb):** `315.95`
+- **Image Size (Mb):** `125.16`
 
 **Computational Performance (seconds):**
-- 10 inputs: `35.71`
-- 100 inputs: `270.19`
+- 10 inputs: `32.41`
+- 100 inputs: `463.92`
 - 10000 inputs: `-1`
 
 ### References
