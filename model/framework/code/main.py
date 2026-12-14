@@ -20,7 +20,7 @@ nnc    = '100'
 # A 5xx that persists is returned as before (that molecule gets an empty row); if the
 # service never answers at all, fail loudly rather than write empty rows.
 ATTEMPTS = 8
-TIMEOUT = 60  # seconds per request
+TIMEOUT = 20  # seconds per request
 PAUSE = 10    # seconds between attempts
 
 
