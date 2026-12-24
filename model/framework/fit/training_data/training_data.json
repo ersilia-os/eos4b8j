@@ -4,7 +4,7 @@
   "task": "Sampling",
   "subtask": "Similarity search",
   "status": "pointers_only",
-  "caveat": "Nothing is trained. The search runs on the authors' web server, so results depend on the copy of GDBChEMBL held there, which cannot be checked against the published file.",
+  "caveat": "Nothing is trained. Each query is sent to the authors' public server, so the model does not work when that server is offline. GDBChEMBL holds computer-enumerated molecules, not a catalogue of compounds that can be bought.",
   "licence_note": "The authors' terms allow free download but not use in patents, or redistribution of large parts without permission. The Zenodo deposit says CC BY 4.0; the stricter terms are kept, as in the October record.",
   "label_origin": "none",
   "negatives": "none",
@@ -18,14 +18,14 @@
       "dataset": "GDBChEMBL (2020), a subset of GDB-17 selected with a ChEMBL-likeness score",
       "n_compounds": 9978095,
       "label_type": "none",
-      "reason_code": "public_dataset",
-      "reason": "Public file of 290 MB, so it is linked. The search runs on a remote server, so the model does not need a copy.",
+      "reason_code": "remote_service",
+      "reason": "Searched live on the authors' server; the model holds no copy. The library is also a public file of 290 MB, which is linked.",
       "dataset_url": "https://zenodo.org/records/5172018/files/GDBChEMBL.smi",
       "data_license": "LicenseRef-GDB-Terms-of-Use",
       "data_license_source": "https://gdb.unibe.ch/downloads/",
       "data_license_basis": "database-terms",
-      "evidence": "model/framework/code/main.py queries gdb-chembl-simsearch.gdb.tools with db=GDBChEMBL; Buhlmann and Reymond 2020 (10.3389/fchem.2020.00046) report 10 million molecules; the Zenodo file was downloaded and has 9,978,095 lines.",
-      "confidence": "medium"
+      "evidence": "model/framework/code/main.py queries gdb-chembl-simsearch.gdb.tools with db=GDBChEMBL; Buhlmann and Reymond 2020 (10.3389/fchem.2020.00046) report 10 million molecules; the Zenodo file was downloaded and has 9,978,095 lines. Hits returned by the server are in that file, at the line number the server gives (checked 2026-12-24).",
+      "confidence": "high"
     }
   ],
   "migration": {
